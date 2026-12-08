@@ -52,7 +52,7 @@ acordes Am, C, D, F, Am, E, Am e E de "House of the Rising Sun", em 6/8, a 117 B
 Requisitos: Keil uVision (MDK) com ARM Compiler 6, o pack `Keil.STM32F1xx_DFP` e um ST-Link.
 
 ```bash
-git clone https://github.com/melfioree/TecladoMusical.git
+git clone https://github.com/melfioree/PWMMusicalKeyboard
 ```
 
 1. Abra `teclado.uvprojx` no Keil. Os componentes CMSIS CORE e Device Startup já estão selecionados.
