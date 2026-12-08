@@ -41,17 +41,6 @@ O som é um **PWM por hardware**: o TIM3 gera a onda quadrada no canal 3, ligado
 - o PWM só é reescrito quando o divisor muda, o que ignora o tremor do ADC
 - o TIM2 (PSC = 5, 12 MHz) só mede tempo em milissegundos, para a música e o debounce
 
-```mermaid
-flowchart LR
-    A["Configurações iniciais"] --> B["Atualiza LCD"]
-    B --> C["Identifica tecla"]
-    C --> D{"É nota?"}
-    D -- "não" --> E["Atualiza oitava e timbre"]
-    E --> B
-    D -- "sim" --> F["Lê o potenciômetro (ADC)<br/>e toca a nota (PWM)"]
-    F --> C
-```
-
 ## Extra: música no SW12
 
 A tabela `tab_musica` guarda `{tecla, oitava, duração}` e usa as mesmas sub-rotinas do teclado. A melodia é o arpejo dos
